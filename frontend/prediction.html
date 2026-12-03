@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New prediction | Heartwise</title><link rel="stylesheet" href="/static/css/style.css">
+  <script src="/static/js/script.js" defer></script>
+</head>
+<body data-page="prediction">
+  <header class="site-header app-header">
+    <a class="brand" href="/dashboard"><span class="brand-mark">H</span> heartwise</a>
+    <nav class="site-nav" aria-label="Account navigation"><a href="/dashboard">Overview</a><a href="/history">History</a><a href="/about">About</a><button class="button button-small button-outline" type="button" data-logout>Log out</button></nav>
+  </header>
+  <main class="page-width content-page">
+    <p class="eyebrow">Model exploration</p><h1>Enter dataset-coded features</h1>
+    <p class="lead narrow">Select values using UCI Cleveland processed dataset encodings. This research model is not validated for clinical use.</p>
+    <div class="notice notice-warm"><strong>Not medical advice</strong><span>Do not use the result to make health decisions. Do not enter identifiable patient information.</span></div>
+    <form id="prediction-form" class="prediction-form" novalidate>
+      <div class="form-grid">
+        <div class="field"><label for="age">Age <span>years</span></label><input id="age" name="age" type="number" min="1" max="120" step="1" required></div>
+        <div class="field"><label for="sex">Sex <span>0 = female, 1 = male in source data</span></label><select id="sex" name="sex" required><option value="">Select…</option><option value="0">0 — Female code</option><option value="1">1 — Male code</option></select></div>
+        <div class="field"><label for="cp">Chest pain type <span>1 = typical, 2 = atypical, 3 = non-anginal, 4 = asymptomatic</span></label><select id="cp" name="cp" required><option value="">Select…</option><option value="1">1 — Typical angina</option><option value="2">2 — Atypical angina</option><option value="3">3 — Non-anginal pain</option><option value="4">4 — Asymptomatic</option></select></div>
+        <div class="field"><label for="trestbps">Resting blood pressure <span>mm Hg</span></label><input id="trestbps" name="trestbps" type="number" min="0" max="400" step="1" required></div>
+        <div class="field"><label for="chol">Serum cholesterol <span>mg/dL</span></label><input id="chol" name="chol" type="number" min="0" max="1000" step="1" required></div>
+        <div class="field"><label for="fbs">Fasting blood sugar flag <span>0 = at most 120 mg/dL, 1 = above 120</span></label><select id="fbs" name="fbs" required><option value="">Select…</option><option value="0">0 — False</option><option value="1">1 — True</option></select></div>
+        <div class="field"><label for="restecg">Resting ECG <span>0 = normal, 1 = ST-T abnormality, 2 = LV hypertrophy</span></label><select id="restecg" name="restecg" required><option value="">Select…</option><option value="0">0 — Normal</option><option value="1">1 — ST-T abnormality</option><option value="2">2 — LV hypertrophy</option></select></div>
+        <div class="field"><label for="thalach">Maximum heart rate achieved <span>bpm</span></label><input id="thalach" name="thalach" type="number" min="0" max="300" step="1" required></div>
+        <div class="field"><label for="exang">Exercise-induced angina <span>0 = no, 1 = yes</span></label><select id="exang" name="exang" required><option value="">Select…</option><option value="0">0 — No</option><option value="1">1 — Yes</option></select></div>
+        <div class="field"><label for="oldpeak">ST depression (oldpeak) <span>relative to rest; numeric</span></label><input id="oldpeak" name="oldpeak" type="number" min="-20" max="20" step="any" required></div>
+        <div class="field"><label for="slope">Peak exercise ST slope <span>1 = upsloping, 2 = flat, 3 = downsloping</span></label><select id="slope" name="slope" required><option value="">Select…</option><option value="1">1 — Upsloping</option><option value="2">2 — Flat</option><option value="3">3 — Downsloping</option></select></div>
+        <div class="field"><label for="ca">Number of major vessels (ca) <span>dataset code 0–3</span></label><select id="ca" name="ca" required><option value="">Select…</option><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></div>
+        <div class="field"><label for="thal">Thalassemia (thal) <span>source codes: 3 = normal, 6 = fixed, 7 = reversible</span></label><select id="thal" name="thal" required><option value="">Select…</option><option value="3">3 — Normal</option><option value="6">6 — Fixed defect</option><option value="7">7 — Reversible defect</option></select></div>
+      </div>
+      <div class="form-actions"><button class="button" type="submit">Submit prediction <span aria-hidden="true">→</span></button><button class="button button-secondary" type="reset">Reset</button></div>
+      <p id="prediction-status" class="form-message" role="status" aria-live="polite"></p>
+      <div id="prediction-loading" class="loading-indicator" hidden><span class="spinner" aria-hidden="true"></span>Running the model and generating the explanation…</div>
+    </form>
+  </main>
+  <footer class="site-footer page-width"><div><strong>Heartwise</strong><span>Educational research project</span></div><div><a href="/about">Safety information</a></div></footer>
+</body>
+</html>

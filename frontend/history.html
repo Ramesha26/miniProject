@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prediction history | Heartwise</title><link rel="stylesheet" href="/static/css/style.css">
+  <script src="/static/js/script.js" defer></script>
+</head>
+<body data-page="history">
+  <header class="site-header app-header">
+    <a class="brand" href="/dashboard"><span class="brand-mark">H</span> heartwise</a>
+    <nav class="site-nav" aria-label="Account navigation"><a href="/dashboard">Overview</a><a href="/history" aria-current="page">History</a><a href="/about">About</a><button class="button button-small button-outline" type="button" data-logout>Log out</button></nav>
+  </header>
+  <main class="page-width content-page">
+    <p class="eyebrow">Your account</p><h1>Prediction history</h1>
+    <p class="lead narrow">Only predictions saved to your account are listed here.</p>
+    <section class="panel history-panel"><div id="history-list" class="prediction-list" aria-live="polite"><p class="muted">Loading your history…</p></div></section>
+    <p id="history-status" class="form-message" role="status" aria-live="polite"></p>
+  </main>
+  <footer class="site-footer page-width"><div><strong>Heartwise</strong><span>Educational research project</span></div><div><a href="/about">Safety information</a></div></footer>
+</body>
+</html>

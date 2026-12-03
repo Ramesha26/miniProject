@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prediction result | Heartwise</title><link rel="stylesheet" href="/static/css/style.css">
+  <script src="/static/js/script.js" defer></script>
+</head>
+<body data-page="result">
+  <header class="site-header app-header">
+    <a class="brand" href="/dashboard"><span class="brand-mark">H</span> heartwise</a>
+    <nav class="site-nav" aria-label="Account navigation"><a href="/dashboard">Overview</a><a href="/history">History</a><a href="/about">About</a><button class="button button-small button-outline" type="button" data-logout>Log out</button></nav>
+  </header>
+  <main class="page-width content-page">
+    <p class="eyebrow">Saved model result</p><h1>Prediction result</h1>
+    <div class="notice notice-warm"><strong>Not a medical diagnosis</strong><span>This result describes an unvalidated model output and must not be used to guide health decisions.</span></div>
+    <section id="result-content" class="result-layout" hidden>
+      <article class="result-banner"><p class="eyebrow">Model estimate · <span id="result-model"></span></p><h2 id="result-label"></h2><p id="result-probability"></p><p class="small">Prediction time: <time id="result-date"></time></p></article>
+      <article class="panel"><div class="section-heading"><div><p class="eyebrow">Submitted values</p><h2>Input summary</h2></div></div><dl id="result-features" class="feature-summary"></dl></article>
+      <article class="panel"><p class="eyebrow">Interpretation</p><h2>What this result means</h2><p>The predicted class is an output from a model trained on the historical Cleveland dataset. The model's probability (if shown) is not clinically calibrated. The feature explanation describes how this model arrived at its output; it does not identify medical causes.</p></article>
+      <div class="form-actions"><a id="open-explanation" class="button" href="/explain">View explainable AI</a><button id="download-report" class="button button-secondary" type="button">Download PDF report</button><a class="button button-outline" href="/dashboard">Return to dashboard</a></div>
+      <p id="report-status" class="form-message" role="status" aria-live="polite"></p>
+    </section>
+    <p id="result-status" class="form-message" role="status" aria-live="polite">Loading saved prediction…</p>
+  </main>
+  <footer class="site-footer page-width"><div><strong>Heartwise</strong><span>Educational research project</span></div><div><a href="/about">Safety information</a></div></footer>
+</body>
+</html>

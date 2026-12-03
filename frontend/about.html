@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About the project | Heartwise</title><link rel="stylesheet" href="/static/css/style.css">
+  <script src="/static/js/script.js" defer></script>
+</head>
+<body data-page="about">
+  <header class="site-header"><a class="brand" href="/"><span class="brand-mark">H</span> heartwise</a><nav class="site-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/login">Sign in</a><a class="button button-small" href="/register">Get started</a></nav></header>
+  <main class="page-width content-page">
+    <p class="eyebrow">About the project</p><h1>Heart Disease Prediction Using Explainable AI</h1>
+    <p class="lead narrow">An educational application demonstrating a scikit-learn classifier trained on the UCI Cleveland processed heart-disease subset, with per-prediction SHAP explanations.</p>
+    <div class="info-grid">
+      <article class="panel"><span class="feature-icon">01</span><h2>Dataset</h2><p>UCI Machine Learning Repository Heart Disease dataset, Cleveland processed subset (303 records). The original target `num` is mapped to 0 for no disease and 1 for values 1–4 (disease presence). Missing feature entries are represented as `?` and imputed inside the training pipeline.</p></article>
+      <article class="panel"><span class="feature-icon">02</span><h2>Model evaluation</h2><p>Training compares logistic regression, a decision tree, random forest, and SVM using a stratified holdout and 5-fold cross-validation. The selected model and evaluation metrics are saved under the backend model directory.</p><a class="text-link" href="/api/health">Check service status</a></article>
+      <article class="panel"><span class="feature-icon">03</span><h2>SHAP explanation</h2><p>Model-compatible SHAP explains a specific saved prediction. Contributions are grouped back to the original input features. They describe the model's behavior, not medical causes or the importance of a feature to a patient.</p></article>
+    </div>
+    <section class="notice notice-warm safety-note"><strong>Important medical disclaimer</strong><p>This software is for education and research only. It is not a medical device, has not been clinically validated, and must not be used to diagnose disease, screen patients, or guide treatment. A model's prediction is not a medical diagnosis. Consult qualified healthcare professionals for medical concerns.</p></section>
+    <section class="panel project-source"><h2>Dataset source and contact</h2><p>UCI Machine Learning Repository: <a class="inline-link" href="https://archive.ics.uci.edu/dataset/45/heart+disease" rel="noopener noreferrer" target="_blank">Heart Disease dataset (ID 45)</a>; Cleveland processed file used by the trainer: <a class="inline-link" href="https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.cleveland.data" rel="noopener noreferrer" target="_blank">processed.cleveland.data</a>.</p><p>Project contact: <a class="inline-link" href="mailto:heartwise-project@example.org">heartwise-project@example.org</a></p></section>
+  </main>
+  <footer class="site-footer page-width"><div><strong>Heartwise</strong><span>Educational research project</span></div><div><a href="/">Home</a><a href="/register">Create account</a></div></footer>
+</body>
+</html>

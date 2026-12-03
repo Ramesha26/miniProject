@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | Heartwise</title><link rel="stylesheet" href="/static/css/style.css">
+  <script src="/static/js/script.js" defer></script>
+</head>
+<body data-page="register">
+  <header class="site-header"><a class="brand" href="/"><span class="brand-mark">H</span> heartwise</a><nav class="site-nav" aria-label="Main navigation"><a href="/about">About</a><a href="/login">Sign in</a></nav></header>
+  <main class="auth-wrap">
+    <section class="auth-card">
+      <p class="eyebrow">Get started</p><h1>Create an account</h1><p class="muted">Your account keeps your saved predictions private to you.</p>
+      <form id="register-form">
+        <label for="full_name">Full name</label><input id="full_name" name="full_name" autocomplete="name" maxlength="120" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <label for="password">Password</label><div class="password-control"><input id="password" name="password" type="password" autocomplete="new-password" minlength="10" maxlength="256" aria-describedby="password-hint" required><button class="toggle-password" type="button" data-toggle-password="password" aria-label="Show password">Show</button></div>
+        <p id="password-hint" class="field-hint">At least 10 characters, including a letter and a number.</p>
+        <label for="confirm_password">Confirm password</label><input id="confirm_password" name="confirm_password" type="password" autocomplete="new-password" minlength="10" maxlength="256" required>
+        <button class="button button-full" type="submit">Create account</button><p class="form-message" role="status" aria-live="polite"></p>
+      </form>
+      <p class="muted small">Already have an account? <a class="inline-link" href="/login">Sign in</a></p>
+    </section>
+  </main>
+  <footer class="site-footer page-width"><div><strong>Heartwise</strong><span>Educational research project</span></div><div><a href="/about">Safety information</a></div></footer>
+</body>
+</html>

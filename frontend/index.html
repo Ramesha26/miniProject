@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore heart disease prediction with a machine-learning model and SHAP explanations. Educational research project only.">
+  <title>Heart Disease Prediction Using Explainable AI</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script src="/static/js/script.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Heartwise home"><span class="brand-mark">H</span> heartwise</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#about-project">About</a><a href="#features">Features</a><a href="/login">Sign in</a><a class="button button-small" href="/register">Get started</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero page-width">
+      <div class="hero-copy">
+        <p class="eyebrow">Heart Disease Prediction · Explainable AI</p>
+        <h1>Understand Your Heart Health with AI</h1>
+        <p class="lead">Explore how a machine-learning model estimates a class from health features—and inspect the factors that influenced that specific result.</p>
+        <div class="hero-actions"><a class="button" href="/register">Get started <span aria-hidden="true">→</span></a><a class="text-link" href="#how-it-works">How it works</a></div>
+        <p class="disclaimer"><span aria-hidden="true">ⓘ</span> Educational research only. This tool is not a medical diagnosis.</p>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of model features and an explanation">
+        <div class="pulse-card">
+          <div class="pulse-heading"><span class="status-dot"></span><span>Explainable model output</span><span class="demo-tag">XAI</span></div>
+          <div class="pulse-line" aria-hidden="true"><span>〰</span></div>
+          <p class="muted small">A model estimate, with context</p><h2>Understand the model</h2>
+          <div class="factor-row"><span>Input features</span><span class="factor-bar"><i></i></span><b>+</b></div>
+          <div class="factor-row"><span>SHAP explanation</span><span class="factor-bar"><i class="short"></i></span><b>±</b></div>
+          <p class="small muted">Illustrative graphic · not a patient result</p>
+        </div>
+      </div>
+    </section>
+    <section id="about-project" class="section-block page-width">
+      <p class="eyebrow">About the project</p><h2>Making model behavior easier to inspect.</h2>
+      <p class="section-intro">This educational web application connects a Flask service, a scikit-learn pipeline, and SHAP explanations. Model outputs describe patterns in the UCI Cleveland dataset—not an individual's medical condition.</p>
+    </section>
+    <section id="features" class="feature-strip page-width">
+      <article><span class="feature-icon">01</span><h2>Private accounts</h2><p>Hashed passwords, protected sessions, and user-scoped prediction history.</p></article>
+      <article><span class="feature-icon">02</span><h2>Real model outputs</h2><p>Predictions come from the evaluated pipeline trained on the sourced dataset.</p></article>
+      <article><span class="feature-icon">03</span><h2>Explainability</h2><p>Explore local feature contributions generated for your saved prediction.</p></article>
+    </section>
+    <section id="how-it-works" class="section-block how-section">
+      <div class="page-width">
+        <p class="eyebrow">How it works</p><h2>From input to explanation</h2>
+        <div class="steps-grid">
+          <article><b>1</b><h3>Enter dataset-coded features</h3><p>Use the Cleveland dataset encodings shown beside each field.</p></article>
+          <article><b>2</b><h3>Review the model output</h3><p>A trained scikit-learn pipeline returns its predicted class and supported probability.</p></article>
+          <article><b>3</b><h3>Inspect SHAP values</h3><p>Feature contributions describe model behavior, not medical causation.</p></article>
+        </div>
+        <a class="button" href="/register">Create an account <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer page-width">
+    <div><strong>Heartwise</strong><span>Educational research project</span></div>
+    <div><a href="/about">Project details</a><a href="mailto:heartwise-project@example.org">Contact: heartwise-project@example.org</a></div>
+    <p class="footer-disclaimer">Medical disclaimer: Not a medical device or substitute for professional diagnosis, advice, or care. For health concerns, contact a qualified healthcare professional.</p>
+  </footer>
+</body>
+</html>

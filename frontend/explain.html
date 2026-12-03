@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explainable AI | Heartwise</title><link rel="stylesheet" href="/static/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="/static/js/script.js" defer></script>
+</head>
+<body data-page="explain">
+  <header class="site-header app-header">
+    <a class="brand" href="/dashboard"><span class="brand-mark">H</span> heartwise</a>
+    <nav class="site-nav" aria-label="Account navigation"><a href="/dashboard">Overview</a><a href="/history">History</a><a href="/about">About</a><button class="button button-small button-outline" type="button" data-logout>Log out</button></nav>
+  </header>
+  <main class="page-width content-page">
+    <p class="eyebrow">Explainable AI</p><h1>Why did this model make its prediction?</h1>
+    <div class="notice notice-warm"><strong>Model explanation only</strong><span>SHAP values describe how the model used the inputs. They do not establish medical causation or clinical importance.</span></div>
+    <section id="explanation-content" hidden>
+      <article class="result-banner"><p class="eyebrow">Prediction #<span id="explanation-id"></span></p><h2 id="explanation-result"></h2><p id="explanation-base"></p></article>
+      <div class="chart-grid">
+        <article class="panel chart-panel"><h2>Feature importance</h2><p class="muted small">Absolute SHAP contribution magnitude for this prediction.</p><div class="chart-container"><canvas id="importance-chart" role="img" aria-label="Chart of per-feature SHAP importance"></canvas></div></article>
+        <article class="panel chart-panel"><h2>Signed contributions</h2><p class="muted small">Positive values push toward the positive model class; negative values push away.</p><div class="chart-container"><canvas id="contribution-chart" role="img" aria-label="Chart of positive and negative SHAP contributions"></canvas></div></article>
+      </div>
+      <article class="panel"><h2>Top five influential inputs</h2><p id="explanation-output" class="muted small"></p><ol id="top-features" class="explanation-list"></ol></article>
+      <a class="button button-outline" href="/dashboard">Return to dashboard</a>
+    </section>
+    <p id="explanation-status" class="form-message" role="status" aria-live="polite">Loading explanation for this saved prediction…</p>
+  </main>
+  <footer class="site-footer page-width"><div><strong>Heartwise</strong><span>Educational research project</span></div><div><a href="/about">Safety information</a></div></footer>
+</body>
+</html>

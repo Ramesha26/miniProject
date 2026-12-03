@@ -1,0 +1,88 @@
+{
+  "dataset": "UCI Heart Disease (Cleveland processed subset)",
+  "source": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+  "target_mapping": "num == 0 -> 0 (absence); num in 1..4 -> 1 (presence)",
+  "training_rows": 303,
+  "duplicate_rows_removed": 0,
+  "missing_values_by_feature": {
+    "ca": 4,
+    "thal": 2
+  },
+  "holdout_size": 61,
+  "selection_metric": "five-fold training-set cross-validation F1, then holdout F1 and accuracy",
+  "selected_model": "logistic_regression",
+  "models": {
+    "logistic_regression": {
+      "cross_validation_f1_mean": 0.8365444245676803,
+      "cross_validation_f1_std": 0.02550620767591018,
+      "accuracy": 0.8688524590163934,
+      "precision": 0.8125,
+      "recall": 0.9285714285714286,
+      "f1_score": 0.8666666666666667,
+      "confusion_matrix": [
+        [
+          27,
+          6
+        ],
+        [
+          2,
+          26
+        ]
+      ]
+    },
+    "decision_tree": {
+      "cross_validation_f1_mean": 0.6848218931177319,
+      "cross_validation_f1_std": 0.03625783134862894,
+      "accuracy": 0.819672131147541,
+      "precision": 0.7741935483870968,
+      "recall": 0.8571428571428571,
+      "f1_score": 0.8135593220338984,
+      "confusion_matrix": [
+        [
+          26,
+          7
+        ],
+        [
+          4,
+          24
+        ]
+      ]
+    },
+    "random_forest": {
+      "cross_validation_f1_mean": 0.7827494734271498,
+      "cross_validation_f1_std": 0.0355022573602628,
+      "accuracy": 0.8852459016393442,
+      "precision": 0.8181818181818182,
+      "recall": 0.9642857142857143,
+      "f1_score": 0.8852459016393442,
+      "confusion_matrix": [
+        [
+          27,
+          6
+        ],
+        [
+          1,
+          27
+        ]
+      ]
+    },
+    "support_vector_machine": {
+      "cross_validation_f1_mean": 0.7973406735108863,
+      "cross_validation_f1_std": 0.026502718828659292,
+      "accuracy": 0.8852459016393442,
+      "precision": 0.8387096774193549,
+      "recall": 0.9285714285714286,
+      "f1_score": 0.8813559322033898,
+      "confusion_matrix": [
+        [
+          28,
+          5
+        ],
+        [
+          2,
+          26
+        ]
+      ]
+    }
+  }
+}
